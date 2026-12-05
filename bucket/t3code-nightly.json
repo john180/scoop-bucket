@@ -1,16 +1,16 @@
 {
-    "version": "0.1.14-nightly.20261204.5719",
+    "version": "0.1.14-nightly.20261205.5748",
     "description": "Desktop app for orchestrating AI coding agents (nightly builds)",
     "homepage": "https://t3.codes",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5719/T3-Code-0.1.14-nightly.20261204.5719-x64.exe#/dl.7z",
-            "hash": "sha512:324aad88ecdfef4e7240db4d05bf266d28b2fc1dd2e5c310b15c6f31fa45b7d79c1e0eb49a4d592de9adce57b47821e2e44ee37a2ed534cb066fd079c5053a52"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261205.5748/T3-Code-0.1.14-nightly.20261205.5748-x64.exe#/dl.7z",
+            "hash": "sha512:6d68958b7d6f07bb9fe9e12032b244f35466a22d32b2fd7d6b90b26100855b73eb69af9b074c2f92e13460c826172eef616ffa0d91d50f3a75a9b494c631165e"
         },
         "arm64": {
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261204.5719/T3-Code-0.1.14-nightly.20261204.5719-arm64.exe#/dl.7z",
-            "hash": "sha512:c60bb8cb5d109f8a077f962a7cc2a11568df1829597cff3ee8b03adc1fe914029e6459d23ae568fbde93b11c07949fb08412b6980ccbb9cbdfd08cbd553aff2b"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14-nightly.20261205.5748/T3-Code-0.1.14-nightly.20261205.5748-arm64.exe#/dl.7z",
+            "hash": "sha512:dca9367ac24cb6a7c536c2d0729b27df199e5a15e98a886037f845545c9afa6255e20b9fdcebd6329e682167d96c34959042d2879319c4d38b9cef494079b353"
         }
     },
     "pre_install": [
